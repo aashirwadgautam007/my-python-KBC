@@ -1,2 +1,1 @@
-# my-python-KBC
-Heyy guys this is my first python program in which I made a KBC replica......
+
